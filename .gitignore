@@ -1,0 +1,22 @@
+# Dependencias
+node_modules
+dist
+dist-ssr
+*.local
+
+# Variables de entorno (¡NUNCA subir las claves!)
+.env
+.env.*
+!.env.example
+
+# Logs y caché
+*.log
+npm-debug.log*
+.vite
+
+# Editor / sistema
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea
+.claude

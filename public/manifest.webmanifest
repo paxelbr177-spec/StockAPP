@@ -1,0 +1,15 @@
+{
+  "name": "StockAPP",
+  "short_name": "StockAPP",
+  "description": "Gestión de stock en tiempo real con escáner de códigos de barras",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#eef2ff",
+  "theme_color": "#4f46e5",
+  "lang": "es-AR",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
